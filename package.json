@@ -1,0 +1,12 @@
+{
+  "name": "arena-volley-foam-roller",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Protocollo foam roller Arena Volley Team Verona 2026/27 - creato da Andrea Bertelli",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "engines": { "node": ">=20" }
+}
